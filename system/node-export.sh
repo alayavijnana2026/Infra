@@ -1,14 +1,13 @@
 #!/bin/bash
-
+# run GH_PROXY="https://ghproxy.net" bash install.sh 1.13.1
 set -e
 
 VERSION="${1:-1.11.1}"
 USER="node_exporter"
 INSTALL_DIR="/usr/local/node_exporter"
 BIN_PATH="/usr/local/bin/node_exporter"
-GH_PROXY="https://gh-proxy.com"
+GH_PROXY="${GH_PROXY:-https://gh-proxy.com}"
 GITHUB_URL="https://github.com/prometheus/node_exporter/releases/download/v${VERSION}/node_exporter-${VERSION}.linux-amd64.tar.gz"
-
 
 
 echo "==> 检测节点地理位置"
