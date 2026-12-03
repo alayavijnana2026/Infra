@@ -7,6 +7,7 @@ USER="node_exporter"
 INSTALL_DIR="/usr/local/node_exporter"
 BIN_PATH="/usr/local/bin/node_exporter"
 GH_PROXY="${GH_PROXY:-https://gh-proxy.com}"
+GH_PROXY="${GH_PROXY%/}"
 GITHUB_URL="https://github.com/prometheus/node_exporter/releases/download/v${VERSION}/node_exporter-${VERSION}.linux-amd64.tar.gz"
 
 
